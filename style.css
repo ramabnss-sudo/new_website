@@ -1,0 +1,50 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+.logo{
+    text-decoration: none;
+    background: linear-gradient(180deg, #1F54FF 0%, #9337C8 99.79%);
+    background-clip: text;
+    color: transparent;
+}
+button.btn1{
+background: #1F54FF;
+}
+.nav-link{
+    color:#000 !important;
+    
+}
+.banner_detalis{
+    display: flex;
+}
+h1{
+    font-size: 48px !important;
+    background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
+
+    background-clip: text;
+    color: transparent;
+}
+span{
+    color: #6c7598;
+    font-size:14px;
+
+}
+div .search{
+
+   background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
+ 
+}
+.icon_box{
+    
+        background: #DFDFE259;
+}
+.icon_border{
+    border-radius:11px;
+
+}
+.scroll_border{
+    color: #525665;
+    border: 1px solid #BBC0D4
+}
