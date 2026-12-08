@@ -48,3 +48,65 @@ div .search{
     color: #525665;
     border: 1px solid #BBC0D4
 }
+.img_sec p{
+ 
+    font-size: 65px;
+    margin: 0;
+    background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
+    background-clip: text;
+    color: transparent;
+}
+.img_sec{
+ 
+    padding: 92px;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url("imgs/detalis_img.jpg");
+   
+}
+section .pop_cate{
+    width:210px;
+    background: #0090FF1C;
+
+}
+section span{
+    font-size: 17px;
+    background: #1F54FF;
+    background-clip: text;
+    color: transparent;
+
+}
+section h2 span{
+    font-size: 48px !important;
+    background: #1F54FF;
+    background-clip: text;
+    color: transparent;
+
+}
+
+section h2{
+     font-size: 48px !important;
+}
+.card_body{
+    font-size: 17px;
+}
+.cards span{
+    background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
+    background-clip: text;
+    color: transparent;
+}
+.card{
+    border: 0.78px solid #9337C8 !important;
+    border-radius: 25px !important;
+}
+.card img{
+    border-radius: 25px;
+}
+.card p{
+    font-size:20px;
+    background: #525665;
+    background-clip: text;
+    color: transparent;
+
+}
