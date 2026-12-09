@@ -65,19 +65,19 @@ div .search{
     background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url("imgs/detalis_img.jpg");
    
 }
-section .pop_cate{
+.Categories .pop_cate{
     width:210px;
     background: #0090FF1C;
 
 }
-section span{
+.Categories .pop{
     font-size: 17px;
     background: #1F54FF;
     background-clip: text;
     color: transparent;
 
 }
-section h2 span{
+.Categories h2 span{
     font-size: 48px !important;
     background: #1F54FF;
     background-clip: text;
@@ -85,28 +85,67 @@ section h2 span{
 
 }
 
-section h2{
+.Categories h2{
      font-size: 48px !important;
 }
-.card_body{
-    font-size: 17px;
+
+.card h5{
+     font-size: 35px !important;
 }
+
 .cards span{
     background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
     background-clip: text;
     color: transparent;
 }
 .card{
+    height:485px;
     border: 0.78px solid #9337C8 !important;
     border-radius: 25px !important;
 }
 .card img{
     border-radius: 25px;
 }
+.trend_cate{
+    height:27px;
+    top:25px;
+    left:25px;
+    position: absolute;
+    border:1px solid #EAA91C;
+    border-radius:10px;
+    width:85px;
+    background: #EAA91C;
+}
+.trend_cate .trend{
+    font-size: 8px;
+    background: #613C07;
+    background-clip: text;
+    color: transparent;
+}
+
+
+
 .card p{
-    font-size:20px;
+    font-size:22px;
     background: #525665;
     background-clip: text;
     color: transparent;
 
+}
+
+.scroll_cate h2{
+    font-size: 48px !important;
+    background: #1F54FF;
+    background-clip: text;
+    color: transparent;
+
+}
+.scroll_cate span{
+    font-size: 48px !important;
+
+}
+.clients .scroll_mark{
+    background: #0D31A8;
+     height:170px;
+    width: 100%;
 }
