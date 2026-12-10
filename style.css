@@ -149,3 +149,95 @@ div .search{
      height:170px;
     width: 100%;
 }
+
+
+.track {
+  animation: scroll 12s linear infinite; /* lower = faster */
+}
+
+.marquee:hover .track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.internship{
+    background: #1F54FF0A;
+
+}
+.internship h2{
+    
+     font-size: 48px !important;
+
+}
+.internship .icon_img{
+    background: linear-gradient(180deg, rgba(100, 136, 255, 0.345) 0%, rgba(151, 71, 255, 0.345) 100%);
+    border-radius: 15px;
+  
+}
+.internship span{
+    font-size: 10px;
+    
+
+}
+.intern_batch p{
+    font-size: 10px;
+    color: #D04816;
+    
+
+    
+}
+.internship .intern_batch{
+    right:45px;
+    border-radius: 6px;
+    height:15px;
+    width:70px;
+    background: #FFEDD4;
+
+}
+/* .quick{
+    background: #C9FFD3 !important;
+
+}  */
+.internship_card .pic{
+    top: 6px;
+    right: 22px;;
+}
+.intern_batch2{
+    background: #0090FF1C !important;
+
+}
+.intern_batch2 p{
+    color: #1F54FF !important;
+
+}
+.internship .lists{
+    list-style-type: none;
+}
+.internship .cmpny{
+  background: #6C7598;
+  background-clip: text;
+    color: transparent;
+
+}
+.internship .submit{
+    padding:6px 25px;
+    border-radius: 12px;
+    border:0;
+    color:#ffff;
+    background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
+
+}
+ul li{
+    background: #6C7598;
+  background-clip: text;
+    color: transparent;
+
+}
+.internship_card{
+    background-color: #ffff;
+    border: 1px solid #BBC0D4;
+    border-radius: 18px;
+}
