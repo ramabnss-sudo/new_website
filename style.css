@@ -1,7 +1,23 @@
 *{
+    
     padding:0px;
     margin:0px;
     box-sizing: border-box;
+}
+
+.source-serif-4 {
+  font-family: "Source Serif 4", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
 }
 .logo{
     text-decoration: none;
@@ -58,7 +74,7 @@ div .search{
 }
 .img_sec{
  
-    padding: 92px;
+    padding: 48px;
     background-position:center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -102,7 +118,18 @@ div .search{
     height:485px;
     border: 0.78px solid #9337C8 !important;
     border-radius: 25px !important;
+    transition: transform 0.3s ease;
 }
+
+.card:hover{
+transform: translateY(-10px);
+ box-shadow: 0px 5px 15px rgba(195, 99, 227, 0.16);
+ border:0.78px solid #d69cf7a1 !important;
+}
+.card:hover h5{
+    color:#1F54FF;
+}
+
 .card img{
     border-radius: 25px;
 }
@@ -190,6 +217,7 @@ div .search{
     
 }
 .internship .intern_batch{
+    top:4px;
     right:45px;
     border-radius: 6px;
     height:15px;
@@ -202,7 +230,7 @@ div .search{
 
 }  */
 .internship_card .pic{
-    top: 6px;
+    top: 10px;
     right: 22px;;
 }
 .intern_batch2{
@@ -240,4 +268,117 @@ ul li{
     background-color: #ffff;
     border: 1px solid #BBC0D4;
     border-radius: 18px;
+    transition: transform 0.6s ease;
+}
+.internship_card:hover{
+    transform: translateY(-10px);
+     box-shadow: 0px 5px 15px rgba(39, 77, 183, 0.3);
+}
+
+.works img{
+    border-radius: 15px;
+    background: linear-gradient(180deg, rgba(65, 109, 255, 0.69) 0%, rgba(191, 81, 255, 0.69) 100%);
+
+}
+.works{
+    width: 500px !important;
+    border-radius: 15px;
+    border: 1px solid #6C7598;
+}
+.works:hover h3{
+    color:#1F54FF;
+
+}
+.works:hover span{
+    color:#1f54ff4d;
+
+}
+
+
+.works p{
+    font-size: 18px;
+    background: #525665;
+    background-clip: text;
+    color: transparent;
+
+}
+.works span{
+    top: 0px;
+    right: 25px;
+    font-size: 96px !important;
+    background: #BBC0D447;
+    background-clip: text;
+    color: transparent;
+}
+.work_profile{
+        padding: 50px 141px;
+}
+.side_arrow img{
+    background: #1F54FF;
+
+    width: 35px;
+    height: 35px;
+    border-radius: 18px;
+    padding: 7px;
+}
+.journey{
+    background: linear-gradient(90deg, #1F54FF 12.46%, #9337C8 100%);
+    height:300px;
+
+}
+.journey button{
+
+    border-radius:9px;
+    background:#ffff;
+    color:#1F54FF;
+   
+
+}
+.journey .btn2{
+    background: transparent;
+
+
+}
+.journey  h2{
+    
+     font-size: 48px !important;
+
+}
+.journey p{
+    background: #DFDFE2;
+    background-clip: text;
+    color: transparent;
+
+}
+.footer .icons{
+    width: 40px;
+    border-radius: 24px;
+    padding: 6px 10px;
+    border: 1px solid #000;
+}
+.email_env img{
+        padding: 13px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #1F54FF 0%, #9337C8 100%);
+
+}
+.email_env .para{
+        border: 1px solid #9337C8;
+        border-radius: 12px;
+}
+.footer ul li{
+    list-style: none;
+  color: #000;
+}
+.footer .footer_bar{
+    width:460px;
+}
+
+ .btns{
+    transform: background-position 0.10s ease;
+
+ }
+.btns:hover{
+    background: linear-gradient(90deg, #1F54FF 0%, #9337C8 100%);
+    background-position: left;
 }
